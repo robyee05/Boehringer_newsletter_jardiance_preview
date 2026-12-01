@@ -42,8 +42,10 @@ a{color:#008c7d;}
   .big-yes{font-size:46px !important;line-height:50px !important;}
   .stat{font-size:26px !important;line-height:30px !important;}
   .outer-pad{padding:16px 0 !important;}
-  .footer-logo{width:50% !important;display:table-cell !important;padding:8px 6px !important;vertical-align:middle !important;}
+  .footer-logo{width:50% !important;display:table-cell !important;padding:8px 6px 16px !important;vertical-align:top !important;}
+  .footer-logo-life{padding-top:13px !important;}
   .footer-logo-bi img{width:110px !important;}
+  .footer-logo-bi img.footer-jl{width:96px !important;}
   .footer-logo-life img{width:135px !important;}
   .btn a{font-size:16px !important;padding:0 !important;white-space:normal !important;}
   .btn{padding:14px 20px !important;}
@@ -112,9 +114,9 @@ a{color:#008c7d;}
 <tr><td class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:16px;line-height:26px;color:#4b3232;">Tisztelt Dr. &lt;%= recipient.lastName %&gt; &lt;%= recipient.firstName %&gt;!</td></tr>
 <tr><td style="height:20px;line-height:20px;font-size:1px;mso-line-height-rule:exactly;">&nbsp;</td></tr>
 <!-- kiemelt idézet: márkakönyv szerinti callout két sárga vonal között -->
-<tr><td class="force-light-head" align="center" style="padding:20px 8px;border-top:2px solid #ffc800;border-bottom:2px solid #ffc800;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:19px;line-height:27px;font-weight:700;color:#008c7d;text-align:center;">A 2-es típusú cukorbetegség kezelése során 2026. február 1. óta ma már a háziorvos is közvetlenül indíthat támogatott SGLT2-gátló terápiát a meghatározott feltételek teljesülése esetén.</td></tr>
+<tr><td class="force-light-head" align="center" style="padding:20px 8px;border-top:2px solid #ffc800;border-bottom:2px solid #ffc800;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:19px;line-height:27px;font-weight:700;color:#008c7d;text-align:center;">2026. február 1-jétől új lehetőség nyílt a 2-es típusú cukorbetegség kezelésében: a meghatározott feltételek teljesülése esetén a <strong>háziorvos is közvetlenül indíthat</strong> támogatott SGLT2-gátló terápiát.</td></tr>
 <tr><td style="height:20px;line-height:20px;font-size:1px;mso-line-height-rule:exactly;">&nbsp;</td></tr>
-<tr><td class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:16px;line-height:26px;color:#4b3232;">De mit jelent ez a mindennapi gyakorlatban? Nézzük meg lépésről lépésre, mikor írható fel a Jardiance<sup style="font-size:10px;line-height:0;vertical-align:super;">®</sup> 70%-os támogatással.</td></tr>
+<tr><td class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:16px;line-height:26px;color:#4b3232;">De mit jelent ez a mindennapi gyakorlatban? Nézzük meg lépésről lépésre, mikor írható fel a <strong>Jardiance</strong><sup style="font-size:10px;line-height:0;vertical-align:super;">®</sup> 70%-os támogatással.</td></tr>
 <tr><td style="height:32px;line-height:32px;font-size:1px;mso-line-height-rule:exactly;">&nbsp;</td></tr>
 
 <!-- ===== LÉPÉSRŐL LÉPÉSRE ===== -->
@@ -142,7 +144,7 @@ a{color:#008c7d;}
 <tr><td colspan="3" class="card-pad" style="border-left:2px solid #bfe2de;border-right:2px solid #bfe2de;border-bottom:2px solid #bfe2de;border-radius:0 0 18px 18px;padding:12px 22px 20px;background-color:#ffffff;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td width="64" valign="middle" style="width:64px;padding-right:16px;"><img src="images/ikon-t2d.png" width="64" height="64" alt="" style="display:block;width:64px;height:64px;"></td>
-    <td valign="middle" class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#4b3232;">Ha dokumentált 2-es típusú diabetes mellitus áll fenn (BNO: E11), lépjünk tovább.</td>
+    <td valign="middle" class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:#4b3232;">Ha dokumentált 2-es típusú diabetes mellitus áll fenn (BNO: E11), ellenőrizze, hogy az alábbi támogatási feltételek valamelyike teljesül-e.</td>
   </tr></table>
 </td></tr></table></td></tr>
 <!-- lefelé mutató nyíl -->
@@ -165,8 +167,8 @@ a{color:#008c7d;}
 </tr>
 <tr><td colspan="3" class="card-pad" style="border-left:2px solid #bfe2de;border-right:2px solid #bfe2de;border-bottom:2px solid #bfe2de;border-radius:0 0 18px 18px;padding:12px 16px 20px;background-color:#ffffff;">
   <!-- egyforma magasságú dobozok: az A és B kártya ugyanannak a táblasornak a cellája -->
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-    <td class="path-card" width="46%" valign="top" bgcolor="#e6f3f2" style="width:46%;background-color:#e6f3f2;border-radius:16px;padding:18px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;width:100%;"><tr>
+    <td class="path-card" width="45%" valign="top" bgcolor="#e6f3f2" style="width:45%;background-color:#e6f3f2;border-radius:16px;padding:18px 16px;">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
         <td width="34" valign="middle" style="width:34px;padding-right:10px;">
           <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="32" height="32" align="center" valign="middle" bgcolor="#008c7d" style="width:32px;height:32px;border-radius:16px;background-color:#008c7d;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:16px;font-weight:900;color:#ffffff;">A</td></tr></table>
@@ -177,19 +179,19 @@ a{color:#008c7d;}
       <div class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:22px;color:#4b3232;">A beteg legalább 3 hónapja életmód-terápiában és metformintartalmú kezelésben részesül, ennek ellenére:</div>
       <div style="height:12px;line-height:12px;font-size:1px;">&nbsp;</div>
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td bgcolor="#ffffff" style="background-color:#ffffff;border:2px solid #ffc800;border-radius:14px;padding:10px 12px;">
+        <td bgcolor="#ffffff" style="background-color:#ffffff;border:2px solid #ffc800;border-radius:14px;padding:10px 10px;">
           <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td width="48" valign="middle" style="width:48px;padding-right:10px;"><img src="images/ikon-hba1c.png" width="48" height="48" alt="" style="display:block;width:48px;height:48px;"></td>
-            <td valign="middle" class="stat" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:30px;line-height:34px;font-weight:900;color:#008c7d;white-space:nowrap;">HbA1c &#8805;7%</td>
+            <td width="40" valign="middle" style="width:40px;padding-right:8px;"><img src="images/ikon-hba1c.png" width="40" height="40" alt="" style="display:block;width:40px;height:40px;"></td>
+            <td valign="middle" class="stat" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:22px;line-height:30px;font-weight:900;color:#008c7d;">HbA1c &#8805;7%</td>
           </tr></table>
         </td></tr></table>
       <div style="height:12px;line-height:12px;font-size:1px;">&nbsp;</div>
       <div class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:22px;font-weight:700;color:#4b3232;">Ebben az esetben teljesül az EÜ70 1/a. támogatási feltétele.<sup style="font-size:10px;line-height:0;vertical-align:super;">1</sup></div>
     </td>
-    <td class="or-cell" width="8%" align="center" valign="middle" style="width:8%;padding:0 6px;">
-      <img src="images/vagy.png" width="48" height="48" alt="VAGY" style="display:block;width:48px;height:48px;margin:0 auto;">
+    <td class="or-cell" width="10%" align="center" valign="middle" style="width:10%;padding:0;">
+      <img src="images/vagy.png" width="56" height="56" alt="VAGY" style="display:block;width:56px;height:56px;margin:0 auto;">
     </td>
-    <td class="path-card" width="46%" valign="top" bgcolor="#e6f3f2" style="width:46%;background-color:#e6f3f2;border-radius:16px;padding:18px 16px;">
+    <td class="path-card" width="45%" valign="top" bgcolor="#e6f3f2" style="width:45%;background-color:#e6f3f2;border-radius:16px;padding:18px 16px;">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
         <td width="34" valign="middle" style="width:34px;padding-right:10px;">
           <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="32" height="32" align="center" valign="middle" bgcolor="#008c7d" style="width:32px;height:32px;border-radius:16px;background-color:#008c7d;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:16px;font-weight:900;color:#ffffff;">B</td></tr></table>
@@ -235,7 +237,7 @@ a{color:#008c7d;}
     <td class="stack stack-gap" width="80" valign="middle" style="width:80px;padding-right:20px;"><img src="images/ikon-igen.png" width="80" height="80" alt="" style="display:block;width:80px;height:80px;"></td>
     <td class="stack" valign="middle">
       <div style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:18px;line-height:24px;font-weight:700;color:#ffffff;">3. lépés – Felírhatom háziorvosként?</div>
-      <div class="big-yes" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:54px;line-height:58px;font-weight:900;color:#ffc800;">Igen.</div>
+      <div class="big-yes" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:54px;line-height:58px;font-weight:900;color:#ffc800; padding-bottom:10px;">Igen.</div>
       <div style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;color:#e3f1ef;">Az EÜ70 1/a. alapján a háziorvos írhat támogatott kezelést.<sup style="font-size:10px;line-height:0;vertical-align:super;">1</sup></div>
     </td>
   </tr></table>
@@ -262,7 +264,7 @@ a{color:#008c7d;}
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td width="64" align="center" valign="middle" bgcolor="#008c7d" style="width:64px;background-color:#008c7d;border-radius:12px;padding:12px 4px;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:17px;line-height:20px;font-weight:900;color:#ffffff;">T2D</td>
     <td width="30" align="center" valign="middle" style="width:30px;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:24px;line-height:24px;font-weight:900;color:#ffc800;">+</td>
-    <td valign="middle" style="border:1px solid #3c8790;border-radius:12px;padding:12px 14px;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:21px;color:#ffffff;"><b style="color:#ffc800;">HbA1c &#8805;7%</b> legalább 3 hónapos életmód-terápia és metformintartalmú kezelés ellenére</td>
+    <td valign="middle" style="border:1px solid #3c8790;border-radius:12px;padding:12px 14px;font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:21px;color:#ffffff;"><b style="color:#ffc800;">HbA1c &#8805; 7%</b> legalább 3 hónapos életmód-terápia és metformintartalmú kezelés ellenére</td>
   </tr></table>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     <td width="45%" style="width:45%;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="height:1px;line-height:1px;font-size:1px;border-top:1px solid #3c8790;">&nbsp;</td></tr></table></td>
@@ -289,75 +291,9 @@ a{color:#008c7d;}
 </td></tr>
 <tr><td style="line-height:0;font-size:0;"><img class="full-img" src="images/ives-sotet-feher.png" width="680" height="45" alt="" style="display:block;width:680px;height:45px;"></td></tr>
 
-<!-- ===== GYORS ELLENŐRZŐLISTA (Gyakorlati megfontolás) ===== -->
-<tr><td class="pad force-light" style="padding:10px 36px 8px;background-color:#ffffff;">
+<!-- ===== CTA szekció ===== -->
+<tr><td class="pad force-light" style="padding:20px 36px 8px;background-color:#ffffff;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-<tr><td bgcolor="#e6f3f2" class="card-pad" style="background-color:#e6f3f2;border-radius:20px;padding:24px 20px 22px;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-    <td class="stack stack-gap" width="64" valign="middle" style="width:64px;padding-right:16px;"><img src="images/ikon-ellenorzolista.png" width="64" height="64" alt="" style="display:block;width:64px;height:64px;"></td>
-    <td class="stack" valign="middle">
-      <div style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:11px;line-height:14px;font-weight:900;letter-spacing:.08em;color:#008c7d;">GYAKORLATI MEGFONTOLÁS</div>
-      <div style="height:4px;line-height:4px;font-size:1px;">&nbsp;</div>
-      <div class="force-light-head" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:21px;line-height:27px;font-weight:900;color:#008c7d;">Gyors ellenőrzőlista a rendeléshez</div>
-      <div style="height:4px;line-height:4px;font-size:1px;">&nbsp;</div>
-      <div class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;color:#4b3232;">Mielőtt felírja, ellenőrizze:</div>
-    </td>
-  </tr></table>
-  <div style="height:18px;line-height:18px;font-size:1px;">&nbsp;</div>
-  <!-- 2×2 egyforma magasságú kártya: soronként ugyanannak a táblasornak a cellái -->
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr>
-    <td class="check-card" width="49%" valign="middle" bgcolor="#ffffff" style="width:49%;background-color:#ffffff;border:1px solid #bfe2de;border-radius:14px;padding:12px 12px;">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td width="48" valign="middle" style="width:48px;padding-right:10px;"><img src="images/ikon-t2d.png" width="48" height="48" alt="" style="display:block;width:48px;height:48px;"></td>
-        <td width="22" valign="middle" style="width:22px;padding-right:8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="16" height="16" style="width:16px;height:16px;border:2px solid #008c7d;border-radius:4px;font-size:1px;line-height:1px;">&nbsp;</td></tr></table></td>
-        <td valign="middle" class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:20px;color:#4b3232;">dokumentált T2D (E11)</td>
-      </tr></table>
-    </td>
-    <td class="check-gap" width="2%" style="width:2%;font-size:1px;line-height:1px;">&nbsp;</td>
-    <td class="check-card" width="49%" valign="middle" bgcolor="#ffffff" style="width:49%;background-color:#ffffff;border:1px solid #bfe2de;border-radius:14px;padding:12px 12px;">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td width="48" valign="middle" style="width:48px;padding-right:10px;"><img src="images/ikon-hba1c.png" width="48" height="48" alt="" style="display:block;width:48px;height:48px;"></td>
-        <td width="22" valign="middle" style="width:22px;padding-right:8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="16" height="16" style="width:16px;height:16px;border:2px solid #008c7d;border-radius:4px;font-size:1px;line-height:1px;">&nbsp;</td></tr></table></td>
-        <td valign="middle" class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:20px;color:#4b3232;">HbA1c &#8805;7% a meghatározott előkezelés ellenére <b style="color:#008c7d;">VAGY</b> megfelelő igazolt társbetegség</td>
-      </tr></table>
-    </td>
-  </tr>
-  <tr><td colspan="3" class="check-vgap" style="height:10px;line-height:10px;font-size:1px;">&nbsp;</td></tr>
-  <tr>
-    <td class="check-card" width="49%" valign="middle" bgcolor="#ffffff" style="width:49%;background-color:#ffffff;border:1px solid #bfe2de;border-radius:14px;padding:12px 12px;">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td width="48" valign="middle" style="width:48px;padding-right:10px;"><img src="images/ikon-dokumentalas.png" width="48" height="48" alt="" style="display:block;width:48px;height:48px;"></td>
-        <td width="22" valign="middle" style="width:22px;padding-right:8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="16" height="16" style="width:16px;height:16px;border:2px solid #008c7d;border-radius:4px;font-size:1px;line-height:1px;">&nbsp;</td></tr></table></td>
-        <td valign="middle" class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:20px;color:#4b3232;">a támogatási feltételek dokumentálva vannak</td>
-      </tr></table>
-    </td>
-    <td class="check-gap" width="2%" style="width:2%;font-size:1px;line-height:1px;">&nbsp;</td>
-    <td class="check-card" width="49%" valign="middle" bgcolor="#ffffff" style="width:49%;background-color:#ffffff;border:1px solid #bfe2de;border-radius:14px;padding:12px 12px;">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-        <td width="48" valign="middle" style="width:48px;padding-right:10px;"><img src="images/ikon-alkalmazasi-eloiras.png" width="48" height="48" alt="" style="display:block;width:48px;height:48px;"></td>
-        <td width="22" valign="middle" style="width:22px;padding-right:8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="16" height="16" style="width:16px;height:16px;border:2px solid #008c7d;border-radius:4px;font-size:1px;line-height:1px;">&nbsp;</td></tr></table></td>
-        <td valign="middle" class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:14.5px;line-height:20px;color:#4b3232;">az aktuális alkalmazási előírás és támogatási feltételek figyelembevételével történt a terápiás döntés</td>
-      </tr></table>
-    </td>
-  </tr>
-  </table>
-</td></tr>
-<tr><td style="height:24px;line-height:24px;font-size:1px;mso-line-height-rule:exactly;">&nbsp;</td></tr>
-
-<!-- ===== KLINIKAI TANULSÁG (összegzés) ===== -->
-<tr><td bgcolor="#ffc800" style="background-color:#ffc800;border-radius:24px 0 24px 0;padding:22px 22px;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-    <td class="stack stack-gap" width="72" valign="middle" style="width:72px;padding-right:16px;"><img src="images/ikon-osszegzes.png" width="72" height="72" alt="" style="display:block;width:72px;height:72px;"></td>
-    <td class="stack" valign="middle">
-      <div style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:11px;line-height:14px;font-weight:900;letter-spacing:.08em;color:#07616c;">KLINIKAI TANULSÁG</div>
-      <div style="height:6px;line-height:6px;font-size:1px;">&nbsp;</div>
-      <div style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:19px;line-height:26px;font-weight:900;color:#07616c;">Ha ezek teljesülnek, a kezelés háziorvosként is elindítható a támogatási szabályoknak megfelelően.</div>
-    </td>
-  </tr></table>
-</td></tr>
-<tr><td style="height:30px;line-height:30px;font-size:1px;mso-line-height-rule:exactly;">&nbsp;</td></tr>
-
 <!-- ===== CTA ===== -->
 <tr><td align="center" class="force-light-head" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:19px;line-height:26px;font-weight:900;color:#008c7d;text-align:center;padding:0 10px 18px;">Tekintse meg az SGLT2-gátlók támogatott felírására vonatkozó aktuális EÜ pontot!</td></tr>
 <tr><td align="center" style="padding:0 0 10px;">
@@ -387,8 +323,8 @@ a{color:#008c7d;}
 <!-- ===== LÁBLÉC ===== -->
 <tr><td class="pad force-light-footer" style="padding:28px 36px 34px;background:#fdfdfd;background-color:#fdfdfd;color:#4b3232;">
   <table role="presentation" class="force-light-footer" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fdfdfd" style="background-color:#fdfdfd;"><tr>
-    <td class="footer-logo footer-logo-bi" width="50%" valign="middle" align="left" style="width:50%;padding:0 15px 15px;"><img src="images/Layer_1_footer.png" width="168" alt="Boehringer Ingelheim" style="width:168px;height:auto;"></td>
-    <td class="footer-logo footer-logo-life" width="50%" valign="middle" align="right" style="width:50%;padding:0 15px 15px;"><img src="images/life-forward.png" width="215" alt="Life forward" style="width:215px;height:auto;"></td>
+    <td class="footer-logo footer-logo-bi" width="50%" valign="top" align="left" style="width:50%;padding:0 15px 15px;"><img src="images/Layer_1_footer.png" width="168" alt="Boehringer Ingelheim" style="display:block;width:168px;height:auto;"><div style="height:14px;line-height:14px;font-size:1px;">&nbsp;</div><img class="footer-jl" src="images/jardiance-logo.png" width="120" alt="Jardiance® (empagliflozin)" style="display:block;width:120px;height:auto;"></td>
+    <td class="footer-logo footer-logo-life" width="50%" valign="top" align="right" style="width:50%;padding:8px 15px 15px;"><img src="images/life-forward.png" width="215" alt="Life forward" style="width:215px;height:auto;"></td>
   </tr></table>
   <div class="force-light-text" style="font-family:'LatoWeb',Arial,Helvetica,sans-serif;font-size:12.5px;line-height:20px;color:#4b3232;padding:0 15px 16px;">
     JARDIANCE 10 mg 30x filmtabletta teljes (fogyasztói) ára 13 660 Ft, EÜ 70%-os támogatással (9 562 Ft) a beteg által fizetendő térítési díja 4 098 Ft. A mindenkor érvényes árak a NEAK honlapján követhetőek, <a href="https://www.neak.gov.hu" target="_blank" style="color:#008c7d;">www.neak.gov.hu</a> Bővebb információkért olvassa el a gyógyszer alkalmazási előírását. Az alkalmazási előírás a Nemzeti Népegészségügyi és Gyógyszerészeti Központ honlapján található meg.<br>
